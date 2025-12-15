@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78529777246",
+    "project_id": "rtdbapp-3rd-quiz",
+    "storage_bucket": "rtdbapp-3rd-quiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78529777246:android:d0bfba26de1bc98201eecf",
+        "android_client_info": {
+          "package_name": "com.example.quizthree"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfzyzsRKEclA5M8fGwFk0hh68ixyy3By4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
